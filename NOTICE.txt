@@ -1,0 +1,3 @@
+Store data: Overture Maps Foundation, places theme (overturemaps.org).
+Licensed under CDLA Permissive 2.0 and Apache 2.0. Includes data from Meta, Microsoft,
+Foursquare, AllThePlaces and others, as listed by Overture for each release.
